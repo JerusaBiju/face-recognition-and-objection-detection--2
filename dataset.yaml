@@ -1,0 +1,5 @@
+
+train: C:/Users/ashik/codes/integrated/EdgeVision/new_datas/train/images  # Path to training images
+val: C:/Users/ashik/codes/integrated/EdgeVision/new_datas/val/images  # Ensure this path is correct for validation labels
+nc: 12  # Number of classes (adjust as per your dataset)
+names: ['chair','dustbin','book','cpu','desk','curtain','fan','projector','id card','mobile','specs','pen']  # List of class names (adjust as per your dataset)
